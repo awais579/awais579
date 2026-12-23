@@ -42,11 +42,4 @@
   <img src="https://img.shields.io/badge/AI%20Workflows-Claude%20%26%20Codex-1f2937?style=flat-square&logo=openai&logoColor=white" alt="AI Workflows" />
 </p>
 
-### 📊 GitHub Stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=awais579&show_icons=true&theme=github_dark&hide_border=true" alt="Awais GitHub Stats" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=awais579&theme=github-dark-blue&hide_border=true" alt="Awais GitHub Streak" />
-</div>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e293b&height=90&section=footer" width="100%" alt="Footer" />
